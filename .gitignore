@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+*.pyc
+accuracy_test_report.csv
+models_list.txt
+test_gemini.py
+list_models.py
