@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What are the store hours for the downtown branch?",
+        "expected_answer": "The downtown branch is open Monday to Friday from 9 AM to 8 PM, and weekends from 10 AM to 6 PM."
+    },
+    {
+        "question": "Do you offer international shipping?",
+        "expected_answer": "Yes, we offer international shipping to over 100 countries. Delivery times and fees vary depending on the destination."
+    },
+    {
+        "question": "What is the return policy for electronics?",
+        "expected_answer": "Electronics can be returned within 30 days of purchase in their original packaging with a receipt. A 10% restocking fee may apply if opened."
+    },
+    {
+        "question": "How can I contact customer support?",
+        "expected_answer": "You can reach customer support via email at support@example.com or call us at 1-800-123-4567 between 8 AM and 9 PM EST."
+    },
+    {
+        "question": "Does the premium plan include cloud storage?",
+        "expected_answer": "Yes, the premium plan includes 1TB of secure cloud storage."
+    }
+]
